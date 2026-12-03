@@ -57,3 +57,4 @@ At 768px and below, major sections stack and card grids adapt. At 480px, restaur
 ## Student profiles
 - GitHub: https://github.com/aevnx
 - LinkedIn: https://www.linkedin.com/in/avnish-kumar-049a90430/
+-website: https://aevnx.github.io/webcapstone/
